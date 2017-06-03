@@ -1,6 +1,8 @@
-zser is a binary encoding format similar to [Google Protocol Buffers][Protobuf]
+zser uses a binary encoding format similar to [Google Protocol Buffers][Protobuf]
 designed to have a compact, self-describing structure that supports
 "Merkleized" content authentication using a git-like tree hashing algorithm.
+
+[Protobuf]: https://developers.google.com/protocol-buffers/
 
 ## zsint: Prefix Varints with a 64-bit Range
 
