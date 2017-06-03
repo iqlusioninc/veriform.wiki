@@ -1,0 +1,1 @@
+* [Encoding]: A description of the zser wire format
